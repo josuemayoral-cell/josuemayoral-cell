@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**josuemayoral-cell/josuemayoral-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About me:
 
-Here are some ideas to get you started:
+- 🔭 I'm actively building my skill set to take on exciting new professional projects.
+- 🌱 I'm currently practicing and improving my skills in Python and SQL.
+- ⚙️ I enjoy developing automations to streamline workflows and boost efficiency.
+- 🎨 Fun fact: Advanced sketch artist & illustrator.
+- 📬 How to reach me: josue.mayoral@alumnos.udg.mx
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical skills:
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
